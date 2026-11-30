@@ -13,7 +13,8 @@ target/
 .settings
 .springBeans
 .sts4-cache
-.vercel
+.vercel.json
+
 
 ### IntelliJ IDEA ###
 .idea
@@ -33,6 +34,7 @@ build/
 
 ### VS Code ###
 .vscode/
+.DS_Store
 
 ### Secrets and local credentials ###
 .env
