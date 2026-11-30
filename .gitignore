@@ -13,7 +13,7 @@ target/
 .settings
 .springBeans
 .sts4-cache
-.vercel.json
+vercel.json
 
 
 ### IntelliJ IDEA ###
